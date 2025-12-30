@@ -1,0 +1,14 @@
+/Users/pasinduiroshan/c#dp/3rdvideo/bin/Debug/net8.0/3rdvideo
+/Users/pasinduiroshan/c#dp/3rdvideo/bin/Debug/net8.0/3rdvideo.deps.json
+/Users/pasinduiroshan/c#dp/3rdvideo/bin/Debug/net8.0/3rdvideo.runtimeconfig.json
+/Users/pasinduiroshan/c#dp/3rdvideo/bin/Debug/net8.0/3rdvideo.dll
+/Users/pasinduiroshan/c#dp/3rdvideo/bin/Debug/net8.0/3rdvideo.pdb
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/3rdvideo.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/3rdvideo.AssemblyInfoInputs.cache
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/3rdvideo.AssemblyInfo.cs
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/3rdvideo.csproj.CoreCompileInputs.cache
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/3rdvideo.dll
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/refint/3rdvideo.dll
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/3rdvideo.pdb
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/3rdvideo.genruntimeconfig.cache
+/Users/pasinduiroshan/c#dp/3rdvideo/obj/Debug/net8.0/ref/3rdvideo.dll
